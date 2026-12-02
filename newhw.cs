@@ -32,7 +32,7 @@ namespace PaymentSystem
         }
     }
 
-    // 3. Alt sınıflar
+    
     class CreditCard : Payment
     {
         public CreditCard(decimal amount) : base(amount) { }
